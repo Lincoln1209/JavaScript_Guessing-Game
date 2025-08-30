@@ -1,0 +1,30 @@
+body{
+    background-image: url("/images/dice-6963532_1280.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+.main{
+    margin: 0 auto;
+    margin-top: 100px;
+    margin-left: 300px;
+    text-align: center;
+}
+
+.Error{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.secondUi{
+    display: none;
+}
+
+.thirdUi{
+    display: none;
+}
+
+.fourthUi{
+    display: none;
+}
